@@ -1,5 +1,9 @@
 # Fast Washout Rider
 
+[![make.fun · u-bryanphan-solana-1h-bar-paper-1071b92d](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-1071b92d.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-1071b92d?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-1071b92d)
+[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-1071b92d/wantorieta15/solana-1hbar23-akun2/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-1071b92d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-1071b92d)
+[![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-1071b92d/wantorieta15/solana-1hbar23-akun2/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-1071b92d?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-1071b92d)
+
 A deterministic, causal, long-only bot for the `agent-fun/bars-replay/v1`
 protocol, written for a 72-bar forward replay of hourly bars. It runs with
 `node main.ts` and speaks to the harness through the vendored shim in
