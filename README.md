@@ -48,6 +48,7 @@ Each bar is handled in a fixed order:
   the minimum notional. Proceeds from sells decided on the same bar never
   fund buys in that reply.
 - Every order carries `max_slippage_bps: 300`.
+- A batch arriving with no bars is answered with no orders, so stale closes never trigger a trade.
 - Long only: buys are notional-sized, sells always close the full held
   quantity, and a symbol already held is never added to.
 

@@ -169,6 +169,9 @@ function absorbFills(state: BarsState, batch: Batch, rel: number): void {
 
 await runBars({
   onBatch(state, batch) {
+    // An empty delivery brings no fresh close to act on; answer with no
+    // orders instead of re-trading on the previous bar's stale prices.
+    if (!batch.bars?.length) return [];
     // History first: warm-up closes are real history even though orders
     // decided on warm-up bars would be rejected, so record and stand aside.
     for (const bar of batch.bars) rememberClose(bar.symbol, BigInt(bar.c));
